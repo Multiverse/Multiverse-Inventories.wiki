@@ -6,7 +6,7 @@
 
 ---
 
-## <a name="mvinv info" href="#wiki-info">•</a>World and Group Information
+## <a name="info" href="#wiki-info">•</a>World and Group Information
 #### Description:
 Displays information about a world or group.
 #### Usage:
@@ -15,8 +15,8 @@ Displays information about a world or group.
 `/mvinv info Survival`   
 `/mvinv info default`   
 #### Aliases:
-`mvinv info`
-`mvinvinfo`
+`mvinv info`  
+`mvinvinfo`  
 `mvinvi` 
 #### Permission:
 `multiverse.inventories.info`
@@ -27,7 +27,7 @@ If a world name and group name are the same, both will be displayed.
 
 ---
 
-## <a name="mvinv import" href="#wiki-import">•</a>Import from MultiInv/WorldInventorie
+## <a name="import" href="#wiki-import">•</a>Import from MultiInv/WorldInventorie
 #### Description:
 Imports data from MultiInv/WorldInventories
 #### Usage:
@@ -36,8 +36,8 @@ Imports data from MultiInv/WorldInventories
 `/mvinv import MultiInv`   
 `/mvinv import WorldInventories`
 #### Aliases:
-`mvinv import`
-`mvinvimport`
+`mvinv import`  
+`mvinvimport`  
 `mvinvim`
 #### Permission:
 `multiverse.inventories.import`
@@ -48,7 +48,7 @@ MultiInv or WorldInventories must be running to use this command.
 
 ---
 
-## <a name="mvinv list" href="#wiki-list">•</a>Group List
+## <a name="list" href="#wiki-list">•</a>Group List
 #### Description:
 Displays a list of groups.
 #### Usage:
@@ -56,8 +56,8 @@ Displays a list of groups.
 #### Examples:
 `/mvinv list`   
 #### Aliases:
-`mvinv list`
-`mvinvlist`
+`mvinv list`  
+`mvinvlist`  
 `mvinvl`
 #### Permission:
 `multiverse.inventories.list`
@@ -68,7 +68,7 @@ Does exactly what it says on the tin.
 
 ---
 
-## <a name="mvinv reload" href="#wiki-reload">•</a>Reload
+## <a name="reload" href="#wiki-reload">•</a>Reload
 #### Description:
 Reloads config file
 #### Usage:
@@ -76,7 +76,7 @@ Reloads config file
 #### Examples:
 `/mvinv reload`   
 #### Aliases:
-`mvinv reload`
+`mvinv reload`  
 `mvinvreload`
 #### Permission:
 `multiverse.inventories.reload`
@@ -84,5 +84,3 @@ Reloads config file
 Does exactly what it says on the tin.
 
 [Back to Top](#wiki-top)
-
----
