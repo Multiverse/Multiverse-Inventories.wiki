@@ -5,7 +5,7 @@
 <center><span style="font-weight:bold;">Do you have a question? See if it's answered in the [[FAQ]]!</span></center>
 ## Basics
 
- * [[Install Multiverse-Inventories]]!
+ * [[Install Multiverse-Inventories|Install Inventories]]!
  * If you've never used Multiverse-Inventories before you should check out the [[Basic Multiverse-Inventories Tutorial]].
  * Read a list of [[frequently asked questions|FAQ]]
 
