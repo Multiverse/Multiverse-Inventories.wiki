@@ -7,7 +7,7 @@
 
  * [[Install Multiverse-Inventories|Install Inventories]]!
  * If you've never used Multiverse-Inventories before you should check out the [[Basic Multiverse-Inventories Tutorial]].
- * Read a list of [[frequently asked questions|FAQ-(Frequently-Asked-Questions)]]
+ * Read a list of [[frequently asked questions|FAQ]]
 
 ---
 
