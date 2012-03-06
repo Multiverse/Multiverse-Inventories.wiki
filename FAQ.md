@@ -2,7 +2,7 @@
 Multiverse-Inventories is a plugin that allows groups of worlds to have their own set of inventories/stats for each player.  Multiverse-Inventories is a module for Multiverse-Core, which means you MUST be running Multiverse-Core to use Multiverse-Inventories. See the [[Basic Multiverse Inventories Tutorial]] for a very brief overview!
 
 ## <a name="not-working" href="#wiki-not-working">•</a>Why is it not working?
-Chances are it _appears_ to be not working because you have given yourself '*' permission which causes you to automatically have [bypass permissions](https://github.com/Multiverse/Multiverse-Inventories/wiki/Big-List-O-Permissions#wiki-bypass-permissions).  If this is __not__ the case, come chat with us on [irc](http://chat.mibbit.com/?server=irc.esper.net&channel=%23multiverse) or open an [issue](https://github.com/Multiverse/Multiverse-Inventories/issues/new)
+Chances are it _appears_ to be not working because you have given yourself '*' permission which causes you to automatically have [bypass permissions](https://github.com/Multiverse/Multiverse-Inventories/wiki/Big-List-O-Permissions#wiki-bypass-permissions).  If this is __not__ the case, come chat with us on [irc](http://chat.mibbit.com/?server=irc.esper.net&channel=%23multiverse) or open an [issue](https://github.com/Multiverse/Multiverse-Inventories/issues)
 
 ## <a name="sharing" href="#wiki-sharing">•</a>What all can be shared?
 Multiverse-Inventories currently allows you to share the following things among worlds in a world group:
