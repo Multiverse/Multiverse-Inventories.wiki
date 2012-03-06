@@ -7,13 +7,14 @@ Chances are it _appears_ to be not working because you have given yourself '*' p
 ## <a name="sharing" href="#wiki-sharing">•</a>What all can be shared?
 Multiverse-Inventories currently allows you to share the following things among worlds in a world group:
 
-* Inventories
-* Health
-* Experience
-* Hunger
-* Bed Spawns (**Requires CraftBukkit 1.1+**)
+* Inventories (inventory, inv)
+* Health (health, hp)
+* Experience (experience, exp, xp)
+* Hunger (hunger, food)
+* Bed Spawns (bed_spawn, bedspawn, bed, beds)
 
-Any combination of these can be set for each world group.  When something is **shared** that means it is the **same** for all worlds sharing it.
+Any combination of these can be set for each world group.  When something is **shared** that means it is the **same** for all worlds sharing it.  To share all of these set a groups shares option to 'all' or '*'.  To share only some of them, simply list the ones you would like to share.
+
 
 ## <a name="groups" href="#wiki-groups">•</a>What is a World Group?
 A "World Group" is a collection of worlds with a specified set of _shares_.  Everything a world group **shares** will be the **same** for all worlds in the world group.  Any worlds on your server **not** in a world group are treated as if they are in a world group **alone** (_Which means they will have their own inventories/stats for each player!_).
