@@ -13,7 +13,9 @@ Multiverse-Inventories currently allows you to share the following things among 
 * Hunger (hunger, food)
 * Bed Spawns (bed_spawn, bedspawn, bed, beds)
 
-Any combination of these can be set for each world group.  When something is **shared** that means it is the **same** for all worlds sharing it.  To share all of these set a groups shares option to 'all' or '*'.  To share only some of them, simply list the ones you would like to share.
+Any combination of these can be set for each world group.  When something is **shared** that means it is the **same** for all worlds sharing it.
+
+To share all of these set a groups shares option to 'all' or '*'.  To share only some of them, simply list the ones you would like to share (using one of the terms in parenthesis above.)
 
 
 ## <a name="groups" href="#wiki-groups">•</a>What is a World Group?
