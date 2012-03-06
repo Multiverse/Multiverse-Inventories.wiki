@@ -6,7 +6,7 @@
 `[[multiverse.inventories.list|Command-reference#wiki-list]]`  
 `[[multiverse.inventories.reload|Command-Reference#wiki-reload]]`  
 
-**Bypass Permissions**  
+<a name="bypass-permission" href="#bypass-permission">**Bypass Permissions**  
 `mvinv.bypass.group.NAME`
 
 `mvinv.bypass.world.NAME`
