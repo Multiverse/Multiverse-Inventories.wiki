@@ -1,7 +1,7 @@
 This document details how sharing works in Multiverse-Inventories.  If you do not care for the nitty gritty details, this page doesn't contain any necessary information though it may be useful as another way to look at the plugin's usability.
 
 ## World Groups
-* **WorldGroup**s contain a list of worlds and details regarding how Multiverse-Inventories will treat players within, leaving and entering that group of worlds.
+* **WorldGroups** contain a list of worlds and details regarding how Multiverse-Inventories will treat players within, leaving and entering that group of worlds.
 * Each **WorldGroup** has a list of **Sharables** called shares.
 * A **Sharable** is a _thing_ (statistics mostly) that remains the same for a player when they move between worlds listed in a **WorldGroup**.  A **Sharable** should really be thought of as that value for purposes of this document.
 * A **Sharable** has two main responsibilities.  It saves the appropriate value from the Minecraft player to a profile file and it loads that value from a profile file to the Minecraft player.  Read about Share Handling below for more details on this.
