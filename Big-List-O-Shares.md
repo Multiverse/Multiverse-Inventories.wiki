@@ -17,5 +17,20 @@ The shares will be listed first with all the possible key words you may use to i
 * **food_level** - the food meter - "hunger bar" - of a player. (**food**)
 * **exhaustion** - part of the hunger mechanics, read more here http://www.minecraftwiki.net/wiki/Hunger#Mechanics (**exhaust**, **exh**)
 * **saturation** - part of the hunger mechanics, read more here http://www.minecraftwiki.net/wiki/Hunger#Mechanics (**sat**)
-* **bed_spawn** - The player's bed spawn location.  This will cause messages to appear that say the bed spawn location is invalid occasionally. (**bedspawn**, **bed**, **beds**, **bedspawns**)
+* **bed_spawn** - the player's bed spawn location.  This will cause messages to appear that say the bed spawn location is invalid occasionally. (**bedspawn**, **bed**, **beds**, **bedspawns**)
+* **potion_effects** - effects from potions on the player.  (**potion**, **potions**)
 
+### Optional Shares - Must be enabled via `/mvinv toggle <sharename>` or they have NO effect.
+
+* **economy** - the player's economy balance.  This one still has some flaws... It WILL transfer balances but it cannot prevent people from paying players in other world groups. (**money**, **econ**, **cash**, **balance**)
+* **last_location** - the player's last location in the world group.  This feature completely overrides any sort of teleport into a world that doesn't share this with the previous world.  This means it may end up teleporting them to a DIFFERENT world than intended on the first try. (**loc**, **location**, **pos**, **position**)
+
+### Grouped Shares - These are "package deals" that include multiple of the above shares with one key word.
+
+* **all** - This includes ALL shares listed above, even the optional ones (though optional shares still must be toggled to have any effect.) (__*__, **everything**)
+* **stats** - includes: hit_points, food_level, saturation, exhaustion, xp, total_xp, lvl, remaining_air, maximum_air, fall_distance, fire_ticks, potion_effects
+* **health** - includes: hit_points, remaining_air, maximum_air, fall_distance, fire_ticks
+* **hunger** - includes: food_level, saturation, exhaustion
+* **air** - includes: remaining_air, maximum_air (**breath**)
+* **experience** - includes: xp, total_xp, lvl (**exp**, **level**)
+* **inventory** - includes: inventory_contents, armor_contents (**inv**, **inventories**)
