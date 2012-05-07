@@ -11,6 +11,7 @@
 
 ## Intermediate
  * See the default `[[config.yml]]` file.
+ * A complete [[Big List O Shares]]
 
 ## Advanced
  * A complete [[Command Reference]]
