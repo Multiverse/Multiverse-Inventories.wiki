@@ -15,3 +15,4 @@
 ## Advanced
  * A complete [[Command Reference]]
  * A simple [[Big List O Permissions]]
+ * An advanced look at [[Sharing Details]]
