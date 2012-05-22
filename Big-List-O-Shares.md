@@ -22,8 +22,8 @@ The shares will be listed first with all the possible key words you may use to i
 
 ### Optional Shares - Must be enabled via `/mvinv toggle <sharename>` or they have NO effect.
 
-* **economy** - the player's economy balance.  This one still has some flaws... It WILL transfer balances but it cannot prevent people from paying players in other world groups. (**money**, **econ**, **cash**, **balance**)
-* **last_location** - the player's last location in the world group.  This feature completely overrides any sort of teleport into a world that doesn't share this with the previous world.  This means it may end up teleporting them to a DIFFERENT world than intended on the first try. (**loc**, **location**, **pos**, **position**)
+<a name="economy" href="#economy">•</a> **economy** - the player's economy balance.  This one still has some flaws... It WILL transfer balances but it cannot prevent people from paying players in other world groups. (**money**, **econ**, **cash**, **balance**)
+<a name="last_location" href="#last_location">•</a> **last_location** - the player's last location in the world group.  This feature completely overrides any sort of teleport into a world that doesn't share this with the previous world.  This means it may end up teleporting them to a DIFFERENT world than intended on the first try. (**loc**, **location**, **pos**, **position**)
 
 ### Grouped Shares - These are "package deals" that include multiple of the above shares with one key word.
 
