@@ -1,12 +1,27 @@
 ## <a name="top" href="#wiki-top">•</a>Index
-1. [World and Group Information](#wiki-info)
-1. [Import from MultiInv/WorldInventories](#wiki-import)
-1. [Group List](#wiki-list)
-1. [Reload](#wiki-reload)
+1. [Group Command](#wiki-group)
+1. [Info Command](#wiki-info)
+1. [Import Command - for importing from MultiInv/WorldInventories](#wiki-import)
+1. [List Command](#wiki-list)
+1. [Reload Command](#wiki-reload)
 
 ---
 
-## <a name="info" href="#wiki-info">•</a>World and Group Information
+## <a name="group" href="#wiki-group">•</a>Group Command 
+#### Description:
+**This is the one command to rule them all!**  This command is used to **create**, **edit**, and **delete** Multiverse-Inventories groups.  It is very easy to use.  Simply type the command and you will be prompted for additional input for anything you'd like to do.  No complicated arguments; Just simple.
+#### Usage:
+`/mvinv group`
+#### Permission:
+`multiverse.inventories.group`
+#### Details:
+This command is a guided command.  Once you type enter the command, it will ask you questions on how to proceed.
+
+[Back to Top](#wiki-top)
+
+---
+
+## <a name="info" href="#wiki-info">•</a>Info Command
 #### Description:
 Displays information about a world or group.
 #### Usage:
@@ -27,7 +42,7 @@ If a world name and group name are the same, both will be displayed.
 
 ---
 
-## <a name="import" href="#wiki-import">•</a>Import from MultiInv/WorldInventorie
+## <a name="import" href="#wiki-import">•</a>Import Command - Import from MultiInv/WorldInventorie
 #### Description:
 Imports data from MultiInv/WorldInventories
 #### Usage:
@@ -48,7 +63,7 @@ MultiInv or WorldInventories must be running to use this command.
 
 ---
 
-## <a name="list" href="#wiki-list">•</a>Group List
+## <a name="list" href="#wiki-list">•</a>List Command
 #### Description:
 Displays a list of groups.
 #### Usage:
@@ -68,7 +83,7 @@ Does exactly what it says on the tin.
 
 ---
 
-## <a name="reload" href="#wiki-reload">•</a>Reload
+## <a name="reload" href="#wiki-reload">•</a>Reload Command
 #### Description:
 Reloads config file
 #### Usage:
