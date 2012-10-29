@@ -15,7 +15,7 @@
 #### Permission:
 `multiverse.inventories.group`
 #### Details:
-This command is a guided command.  Once you type enter the command, it will ask you questions on how to proceed.
+This command is a guided command.  Once you enter the command, it will ask you questions on how to proceed.
 
 [Back to Top](#wiki-top)
 
