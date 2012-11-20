@@ -17,3 +17,4 @@
  * A complete [[Command Reference]]
  * A simple [[Big List O Permissions]]
  * An advanced look at [[Sharing Details]]
+ * How developers can use this with their plugins [[Developer API]]
