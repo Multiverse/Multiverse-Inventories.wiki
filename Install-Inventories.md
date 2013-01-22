@@ -4,7 +4,7 @@ _NOTE:_ This page is under construction. Currently Inventories does not have a f
 
 
 ### Step 1: Make sure you have at least CraftBukkit Recommended Build(RB)
-CraftBukkit 1.1 is recommended.  Pre-1.1 versions do not support sharing of bed spawns!
+CraftBukkit 1.1 is recommended.  Pre-1.1 versions do not support sharing of bed spawns! outdate
 
 ~~Grab latest version from [here](http://ci.bukkit.org/job/dev-CraftBukkit/Recommended/).~~
 
