@@ -6,6 +6,7 @@ The shares will be listed first with all the possible key words you may use to i
 
 * **inventory_contents** - the contents of a player's inventory NOT including armor.
 * **armor_contents** - the player's armor. (**armor**)
+* **ender_chest** - The contents of a player's Ender Chest.
 * **hit_points** - the player's health. (**health**, **hp**, **hitpoints**)
 * **remaining_air** - the player's remaining breath, for when they're underwater.
 * **maximum_air** - the player's maximum breath, which may be altered by plugins.
