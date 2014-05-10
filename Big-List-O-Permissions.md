@@ -1,10 +1,10 @@
 ## ALL Multiverse-Inventories Permissions
 
 <a name="command-permissions" href="#command-permissions">•</a>**Command Permissions**  
-`[[multiverse.inventories.info|Command-Reference#wiki-info]]`  
-`[[multiverse.inventories.import|Command-Reference#wiki-import]]`  
-`[[multiverse.inventories.list|Command-reference#wiki-list]]`  
-`[[multiverse.inventories.reload|Command-Reference#wiki-reload]]`  
+[[multiverse.inventories.info|Command-Reference#wiki-info]]  
+[[multiverse.inventories.import|Command-Reference#wiki-import]]  
+[[multiverse.inventories.list|Command-reference#wiki-list]]  
+[[multiverse.inventories.reload|Command-Reference#wiki-reload]]  
 
 <a name="bypass-permissions" href="#bypass-permissions">•</a>**Bypass Permissions**  
 `mvinv.bypass.group.NAME`
