@@ -33,3 +33,7 @@ Anything sharable that is **not** listed in a group will not be shared between t
 
 ## <a name="bypass" href="#wiki-bypass">•</a>Is there a way admins can ignore the effects of this plugin?
 Yes!  There are permissions available of this.  Please refer to the [[Big List O Permissions]]
+
+## <a name="import-existing" href="#wiki-import-existing">•</a>How do I import inventories from an existing vanilla world?
+
+The playerdata is stored in .dat format. How can I transfer that information into my MVInventories server?
