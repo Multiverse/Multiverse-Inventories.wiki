@@ -24,7 +24,8 @@ A "World Group" is a collection of worlds with a specified set of _shares_.  Eve
 
 ## <a name="create-groups" href="#wiki-create-groups">•</a>How do I create a World Group?
 
-Answer goes here.
+After installing, from in-game, run the command:
+    /mvinv group
 
 ## <a name="unshare" href="#wiki-unshare">•</a>How do I make worlds NOT share stuff?
 Anything sharable that is **not** listed in a group will not be shared between the worlds in that group.  If you want a world that does not share anything with any other world, simply do not put it into a group.  To rephrase, any world not in a group will have it's _own_ set of inventories/stats for each player.
