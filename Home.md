@@ -1,5 +1,5 @@
 # The Multiverse Inventories Wiki
-##Multiverse-Inventories is no longer supported. We highly recommend switching to [Per World Inventory](https://www.spigotmc.org/resources/per-world-inventory.4482/) which supports importing your inventories from Multiverse-Inventories.
+##Multiverse-Inventories is no longer supported. We highly recommend switching to [xInventories](https://www.spigotmc.org/resources/xinventories.657/) which supports importing your inventories from Multiverse-Inventories.
 ##<center><span style="font-size:30px;font-weight:bold">[Core](https://github.com/Multiverse/Multiverse-Core/wiki) | [Portals](https://github.com/Multiverse/Multiverse-Portals/wiki) | [NetherPortals](https://github.com/Multiverse/Multiverse-NetherPortals/wiki) | [SignPortals](https://github.com/Multiverse/Multiverse-SignPortals/wiki) | [Adventure(β)](https://github.com/Multiverse/Multiverse-Adventure/wiki) | Inventories(β)</font></center>
 <center>![Multiverse 2 Logo](http://static.onarandombox.com/mv-logo.png)</center>
 ---
