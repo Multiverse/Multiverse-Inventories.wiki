@@ -42,7 +42,7 @@ If a world name and group name are the same, both will be displayed.
 
 ---
 
-## <a name="import" href="#wiki-import">•</a>Import Command - Import from MultiInv/WorldInventorie
+## <a name="import" href="#wiki-import">•</a>Import Command - Import from MultiInv/WorldInventories
 #### Description:
 Imports data from MultiInv/WorldInventories
 #### Usage:
