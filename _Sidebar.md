@@ -1,0 +1,1 @@
+# [Click here to go to the Multiverse-Inventories wiki home](https://github.com/Multiverse/Multiverse-Core/wiki/Home-(Inventories))
