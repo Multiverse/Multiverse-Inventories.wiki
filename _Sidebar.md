@@ -1,1 +1,1 @@
-# [Click here to go to the Multiverse-Inventories wiki home](https://github.com/Multiverse/Multiverse-Core/wiki/Home-(Inventories))
+# This wiki is outdated. [Click here to go to the updated Multiverse-Inventories wiki home](https://github.com/Multiverse/Multiverse-Core/wiki/Home-(Inventories))
